@@ -1,7 +1,8 @@
 # EvE.CC downloads
 
-Windows installer and updates for **EvE.CC**. This repository has **no source code**.
+THIS PROGRAM IS IN CLOSED TESTING AND ONLY SHARED WITH MY CORPORATION AT THE TIME
 
-You need an invite from the person who shared EvE.CC. Do not post invites here.
+Windows installer and updates for **EvE.CC**. This repository has **no source code**.
+The software needs a license key to run
 
 This software is proprietary. See `LICENSE` and `NOTICE`.
